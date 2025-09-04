@@ -1,0 +1,146 @@
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-height: 80vh; /*モーダルの最大高さを画面の80％に制限*/
+  overflow-y: auto; /*内容がはみ出たらスクロール*/
+}
+
+.log-scroll {
+  max-height: 300px;         /* ログ部分の最大高さ */
+  overflow-y: auto;          /* 縦スクロール可能に */
+  margin-bottom: 20px;       /* ボタンとの間隔確保 */
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #fff);
+  text-align: center;
+  padding: 40px;
+  color: #333;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+#scores {
+  margin: 20px auto;
+  width: 200px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px;
+  font-size: 1.2em;
+  border: 1px solid #ccc;
+}
+
+th {
+  background-color: #80cbc4;
+  color: white;
+}
+
+td {
+  font-weight: bold;
+}
+
+.btn {
+  font-size: 2em;
+  padding: 15px 30px;
+  margin: 15px;
+  border: none;
+  border-radius: 12px;
+  background-color: #4db6ac;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.3s;
+}
+
+
+.btn {
+  border: none;
+  background: none;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.btn img {
+  width: 80px;     /* 画像サイズ調整 */
+  height: auto;    /* 縦横比を維持 */
+  transition: transform 0.2s;
+}
+
+.btn:hover img {
+  transform: scale(1.1);  /* ホバー時にちょっと大きく */
+}
+.hand-img {
+  width: 100px;
+  height: auto;
+  margin: 10px;
+}
+
+@keyframes pop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); } /* 膨らむ大きさ */
+  100% { transform: scale(1); }
+}
+
+.hand-img.animate {
+  animation: pop 0.3s ease; /*アニメーションをどのくらい時間かけて実行するか*/
+}
+
+.btn-style {
+  padding: 12px 24px;
+  margin: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg,#2196F3, #64B5F6);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-style:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+.btn-style:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+
+

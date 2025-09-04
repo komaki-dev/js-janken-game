@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>ジャンケンゲーム</title>
+  </head>
+  <body>
+    <h1>ジャンケンゲーム</h1>
+    <div id="resultModal" class="modal hidden">
+      <div class="modal-content">
+        <h1>結果発表</h1>
+        <div class="log-scroll">
+          <h2>対戦ログ</h2>
+          <table border="1" id="resultTable">
+            <tr>
+              <th>対戦数</th>
+              <th>自分の手</th>
+              <th>相手の手</th>
+              <th>勝敗</th>
+            </tr>
+          </table>
+        </div>
+
+        <h2>勝率</h2>
+        <p id="winRate"></p>
+        <button id="backBtn" class="btn-style">勝負を続ける</button>
+        <button id="reStartBtn" class="btn-style">勝負をやり直す</button>
+        <button id="saveBtn" class="btn-style">ログを保存する</button>
+        
+      </div>
+    </div>
+    <div id="scores">
+      <table border="1">
+        <tr>
+          <th>勝ち</th>
+          <th>負け</th>
+          <th>あいこ</th>
+        </tr>
+        <tr>
+          <td id="win">0</td>
+          <td id="lose">0</td>
+          <td id="draw">0</td>
+        </tr>
+      </table>
+    </div>
+    <button id="csvBtn" class="btn-style">csvで保存</button>
+    <div id="resultBtn"></div>
+    <h2>最初は✊。ジャンケン…</h2>
+    <br /><br />
+    <h2 id="aiHand"></h2>
+    <br />
+    <h2 id="result"></h2>
+    <br />
+    <h2 id="userHand"></h2>
+
+    <button class="btn" data-hand="グー"><img src="img/guu.png" /></button
+    ><button class="btn" data-hand="チョキ"><img src="img/choki.png" /></button
+    ><button class="btn" data-hand="パー"><img src="img/paa.png" /></button>
+  </body>
+  <script type="text/javascript" src="./jan.js"></script>
+</html>
